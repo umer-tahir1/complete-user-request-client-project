@@ -1,0 +1,70 @@
+{
+  "categories": [
+    { "id": "cat-starters", "name": "Starters" },
+    { "id": "cat-main", "name": "Main Course" },
+    { "id": "cat-desserts", "name": "Desserts" },
+    { "id": "cat-beverages", "name": "Beverages" }
+  ],
+  "cuisines": [
+    { "id": "cui-french", "name": "French" },
+    { "id": "cui-modern-european", "name": "Modern European" },
+    { "id": "cui-mediterranean", "name": "Mediterranean" },
+    { "id": "cui-italian", "name": "Italian" },
+    { "id": "cui-pastry", "name": "Pastry" },
+    { "id": "cui-cellar", "name": "Wine Cellar" }
+  ],
+  "menu": [
+    {
+      "id": "menu-1",
+      "name": "Pan-Seared Scallops",
+      "description": "With cauliflower puree, crispy pancetta, and black truffle oil",
+      "detail": "Sustainably harvested diver scallops from Maine, seared to golden perfection and paired with our signature cauliflower-Gruyere puree.",
+      "price": 32,
+      "categoryId": "cat-starters",
+      "cuisineId": "cui-french",
+      "image": "https://images.unsplash.com/photo-1750943024048-a4c9912b1425?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwZm9vZCUyMHBsYXRpbmclMjBlbGVnYW50fGVufDF8fHx8MTc3NDMzOTQyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "badges": ["Chef's Special", "Gluten-Free"],
+      "discountType": "none",
+      "discountValue": 0,
+      "specialOffer": ""
+    },
+    {
+      "id": "menu-2",
+      "name": "Wagyu Beef Tenderloin",
+      "description": "With roasted heritage vegetables, red wine reduction, and herb butter",
+      "detail": "A5 Japanese Wagyu, 21-day dry-aged in our private cellar, served with a 2018 Bordeaux reduction.",
+      "price": 85,
+      "categoryId": "cat-main",
+      "cuisineId": "cui-modern-european",
+      "image": "https://images.unsplash.com/photo-1682159173065-2b49ffd61adb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwc3RlYWslMjBkaW5uZXIlMjBzb3BoaXN0aWNhdGVkfGVufDF8fHx8MTc3NDQ2ODYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "badges": ["Premium", "Signature"],
+      "discountType": "none",
+      "discountValue": 0,
+      "specialOffer": ""
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gallery-1",
+      "title": "Elegant Interior",
+      "category": "Ambiance",
+      "image": "https://images.unsplash.com/photo-1769773297747-bd00e31b33aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBmaW5lJTIwZGluaW5nJTIwcmVzdGF1cmFudCUyMGludGVyaW9yfGVufDF8fHx8MTc3NDQ2NDk2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "order": 1
+    },
+    {
+      "id": "gallery-2",
+      "title": "Gourmet Plating",
+      "category": "Cuisine",
+      "image": "https://images.unsplash.com/photo-1750943024048-a4c9912b1425?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwZm9vZCUyMHBsYXRpbmclMjBlbGVnYW50fGVufDF8fHx8MTc3NDMzOTQyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "order": 2
+    }
+  ],
+  "content": {
+    "homeHeadline": "Where Culinary|Art Becomes|Legend",
+    "aboutHeadline": "A Legacy of Excellence",
+    "aboutBodyOne": "At Elegance, we believe dining transcends the act of eating - it's the art of creating moments that linger in memory long after the last bite. Since 2004, our master chefs have woven tradition and innovation into every plate, every pour, every encounter.",
+    "aboutBodyTwo": "Every ingredient is sourced with intention. Every dish is a composition. Every evening is a performance - and you are our most honoured guest.",
+    "contactEmail": "reservations@elegance.com"
+  },
+  "reservations": []
+}
